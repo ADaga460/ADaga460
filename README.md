@@ -14,8 +14,8 @@
 ```yaml
 name: Aarav Daga
 education: CS @ Penn State
-focus: C / C++ systems — kernels, emulators, distributed storage
-currently: looking for systems-level roles (the lower the level, the better)
+focus: C / C++ systems
+currently: looking for systems-level roles
 ```
 
 ---
@@ -31,21 +31,21 @@ currently: looking for systems-level roles (the lower the level, the better)
 
 > **dist-kv-store**
 >
-> A distributed key-value store with replication and consistency across nodes — not a hash map with extra steps | `C++` `Distributed Systems` `Replication` `Networking`
+> A distributed key-value store with replication and consistency across nodes | `C++` `Distributed Systems` `Replication` `Networking`
 >
 > [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ADaga460/dist-kv-store)
 
 
 > **emulator**
 >
-> Instruction-level CPU emulation — fetch, decode, execute, repeat — implemented in C down to the register | `C` `Emulation` `Computer Architecture`
+> Instruction-level CPU emulation (fetch, decode, execute, repeat) implemented in C | `C` `Emulation` `Computer Architecture`
 >
 > [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ADaga460/emulator)
 
 
 > **blackhole-sim**
 >
-> Physics-accurate black hole simulation — numerically stable integration that doesn't blow up | `C++` `Numerical Methods` `Simulation`
+> Physics-accurate black hole simulation | `C++` `Numerical Methods` `Simulation`
 >
 > [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ADaga460/blackhole-sim)
 
