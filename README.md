@@ -23,16 +23,9 @@ focus: C / C++ systems
 ### Experience
 
 > **Lockheed Martin** — Platform Engineering Intern
->
-> Shipped 9 merged MRs across a full-stack Go/React MLOps platform serving 7,500 enterprise users; reduced API latency 60% across 4 pipelines and capped peak compute load with a per-pod GPU concurrency limiter | `Go` `React` `Kubernetes`
 
 > **Lockheed Martin** — Software Engineering Intern *(via Nittany AI Alliance)*
->
-> Fixed 11 distributed-training bugs in a CUDA-accelerated 3D reconstruction framework across 2× NVIDIA GPUs — tensor memory layout, NCCL gradient sync, process-group deadlocks — and implemented rank-0 stochastic parameter broadcast for cross-worker state consistency | `CUDA` `NCCL` `PyTorch`
 
-> **ASME Assistive Tech** — Lead Software Developer
->
-> Led a 5-person team building real-time speech-translation glasses on ESP32; hit <200 ms audio latency through an optimized Bluetooth pipeline and custom C++/Python firmware with debounced I/O and buffer management | `C++` `ESP32` `Embedded`
 
 ---
 
