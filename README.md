@@ -16,9 +16,8 @@ name: Aarav Daga
 education: CS @ Penn State (Minor in Computer Engineering)
 prev: Platform Engineering Intern @ Lockheed Martin, Software Engineering Intern @ Lockheed Martin/Nittany AI
 focus: C / C++ systems
-**Portfolio:** [adaga460.github.io](https://adaga460.github.io/)
 ```
-
+**Portfolio:** [adaga460.github.io](https://adaga460.github.io/)
 ---
 
 ### Experience
